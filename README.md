@@ -2,7 +2,7 @@
 
 A small dog sim: look after a Shiba with a mind of his own. Feed him, walk him, let him out in time. Look after him and he comes when you call. Forget him and he stops listening, makes a mess and falls asleep wherever he stands.
 
-**[Play with Hund](https://mwmckenzie.github.io/hund/)** (runs in your browser, about 44 MB to load)
+**[Play with Hund](https://mwmckenzie.github.io/hund/)** (runs in your browser, about 46 MB to load)
 
 ![A low-poly house without a roof, seen from above, with a fenced yard and a Shiba](docs/hund.png)
 
@@ -15,6 +15,7 @@ A small dog sim: look after a Shiba with a mind of his own. Feed him, walk him, 
 | **Move the camera** | drag, or click a spot | **W** **A** **S** **D** | drag |
 | **Zoom** | **Ctrl** + scroll | **+** and **−** | pinch |
 | **Show and hide cards** | the buttons at the bottom | **1** to **7**, **H** for all | the buttons at the bottom |
+| **Sound** on, off, volume | the last button at the bottom | **M** | the last button at the bottom |
 
 In full screen, the wheel zooms without **Ctrl** and the arrow keys move the camera too.
 
@@ -27,6 +28,7 @@ In full screen, the wheel zooms without **Ctrl** and the arrow keys move the cam
 - **Accidents:** if nobody lets him out, he leaves puddles and piles. You clean up, the screen keeps count.
 - **Exercise:** only running outside helps. One lap around the house is worth about half the bar.
 - **A life of his own:** after a call he stays with you for 30 to 60 seconds. Then he explores, follows scents, patrols the fence, digs, plays with his ball or gets the zoomies.
+- **Sound:** his voice and paws come from where he is, quieter from far away. He whines at a closed door, and more urgently when he can't wait.
 
 The page has a small model of these rules to play with.
 
@@ -42,6 +44,7 @@ Made with Unity 6. This repository holds the web version, not the Unity project.
 | `Raycaster` | `GlideTo("x,z")` | moves the camera to a spot on the ground |
 | `Raycaster` | `SetPointerInside(0 or 1)` | hides or shows the orange ring |
 | `ComposerZoom` | `Zoom(notches)` | above 0 zooms in, below 0 zooms out |
+| `Sounds` | `Wake()` | allows sound; a browser needs a click or a key first |
 
 To run it on your own computer:
 

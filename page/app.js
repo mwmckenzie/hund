@@ -13,6 +13,8 @@
   // Methods of MouseRaycaster and ComposerZoomController in the Unity project.
   const camera = (method, value) => app?.SendMessage('Raycaster', method, value);
   const zoom = (notches) => app?.SendMessage('ComposerZoom', 'Zoom', notches); // above 0: closer, 2 meters each
+  // A browser allows sound after the first click or key, wherever on the page that is.
+  for (const type of ['pointerdown', 'keydown']) addEventListener(type, () => app?.SendMessage('Sounds', 'Wake'), { capture: true });
   let touched = false; // whether someone has used the app yet
   const called = () => {
     touched = true;
@@ -54,9 +56,9 @@
 
   // ---- Keys ----
   // Unity would swallow all keys of the page. It only gets the ones it uses, and only while it is in view: W A S D for
-  // the camera, 1 to 7 and H for the cards.
+  // the camera, 1 to 7 and H for the cards, M for the sound.
   // The arrows scroll the page, except in full screen.
-  const KEYS = ['KeyW', 'KeyA', 'KeyS', 'KeyD', 'KeyH', 'Digit1', 'Digit2', 'Digit3', 'Digit4', 'Digit5', 'Digit6', 'Digit7'];
+  const KEYS = ['KeyW', 'KeyA', 'KeyS', 'KeyD', 'KeyH', 'KeyM', 'Digit1', 'Digit2', 'Digit3', 'Digit4', 'Digit5', 'Digit6', 'Digit7'];
   for (const type of ['keydown', 'keypress', 'keyup']) {
     addEventListener(type, (e) => {
       const moves = KEYS.includes(e.code) || (isFull() && e.code.startsWith('Arrow'));
@@ -179,7 +181,7 @@
     };
     document.body.append(script);
   }
-  // On a phone, ask before loading 44 MB.
+  // On a phone, ask before loading 46 MB.
   if (matchMedia('(pointer: coarse) and (max-width: 900px), (pointer: coarse) and (max-height: 500px)').matches) {
     track.hidden = status.hidden = true;
     start.hidden = false;
