@@ -28,6 +28,7 @@ In full screen, the wheel zooms without **Ctrl** and the arrow keys move the cam
 - **Accidents:** if nobody lets him out, he leaves puddles and piles. You clean up, the screen keeps count.
 - **Exercise:** only running outside helps. One lap around the house is worth about half the bar.
 - **A life of his own:** after a call he stays with you for 30 to 60 seconds. Then he explores, follows scents, patrols the fence, digs, plays with his ball or gets the zoomies.
+- **Movement:** he walks or runs with his own steps, and each paw stays where it lands.
 - **Sound:** his voice and paws come from where he is, quieter from far away. He whines at a closed door, and more urgently when he can't wait.
 
 The page has a small model of these rules to play with.
@@ -54,4 +55,4 @@ python -m http.server 8000
 
 Then open http://localhost:8000.
 
-Created by Matthew McKenzie. The dog, house, furniture and yard are from the POLYGON packs by [Synty Studios](https://syntystore.com/). The emojis are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, under the MIT License. The font is [Fredoka](https://github.com/hafontia/Fredoka-One), under the SIL Open Font License.
+Created by Matthew McKenzie. The dog, house, furniture and yard are from the POLYGON packs by [Synty Studios](https://syntystore.com/). The sounds are from Unity Asset Store packs and public domain (CC0) recordings on [Freesound](https://freesound.org/). The emojis are [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) by Microsoft, under the MIT License. The font is [Fredoka](https://github.com/hafontia/Fredoka-One), under the SIL Open Font License.
